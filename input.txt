@@ -1,0 +1,9 @@
+Hello Team,
+
+Please contact our support at support@example.com or sales@example.org.
+For partnerships, reach out to PARTNERS@Example.com and cc: admin.team@example.co.uk.
+
+Non-emails to ignore: user@localhost, not-an-email, name@example.
+
+Thanks,
+Lalit

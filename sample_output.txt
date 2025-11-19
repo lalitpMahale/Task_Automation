@@ -1,0 +1,4 @@
+Starting email extraction...
+Reading from: <project>/CodeAlpha_Task_Automation/input.txt
+Found 4 email address(es). Saved to 'emails_extracted.txt'.
+Output directory: <project>/CodeAlpha_Task_Automation/output
